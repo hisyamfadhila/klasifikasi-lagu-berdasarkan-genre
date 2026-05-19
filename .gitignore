@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+temp_audio.wav
+*.tmp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large local datasets
+Data/
+dataset/
+datasets/
